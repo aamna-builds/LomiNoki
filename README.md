@@ -4,19 +4,6 @@
 
 **The cutesy table duo.** Two small desk robots, Lomi and Noki, with screen faces that show their feelings, keep your study timer and play your music.
 
-![Status](https://img.shields.io/badge/status-concept%20%2F%20v1%20planning-orange)
-![Controller](https://img.shields.io/badge/controller-ESP32--WROVER-E7352C)
-![Body](https://img.shields.io/badge/body-3D%20printed%20%2B%20wooden%20base-8B5A2B)
-![Budget](https://img.shields.io/badge/budget-under%20%E2%82%B95%2C000-informational)
-
-[About](#about) ·
-[Concept sketches](#concept-sketches) ·
-[Notebook](#notebook-page) ·
-[Version 1](#version-1) ·
-[Emotions](#emotions) ·
-[Parts](#parts-v1) ·
-[Roadmap](#roadmap)
-
 </div>
 
 ---
