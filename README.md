@@ -1,1 +1,1 @@
-# Lomi-Noki
+# LomiNoki
